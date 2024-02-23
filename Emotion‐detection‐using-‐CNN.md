@@ -73,8 +73,5 @@ The CNN model architecture consists of several convolutional and pooling layers,
 
 ## Authors
 
-- [Your Name](https://github.com/yourusername)
+- [Bernard George Charles](https://github.com/MeGaTroNOO7)
 
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
