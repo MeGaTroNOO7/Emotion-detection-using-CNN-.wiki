@@ -1,6 +1,4 @@
 
-# Emotion Recognition Project Documentation
-
 ## Overview
 
 This project implements a Convolutional Neural Network (CNN) model for emotion recognition using the FER2013 dataset. The CNN model classifies facial expressions into seven emotions: angry, disgusted, fearful, happy, neutral, sad, and surprised. The project offers two main functionalities: training the model and performing real-time emotion detection through a webcam feed.
