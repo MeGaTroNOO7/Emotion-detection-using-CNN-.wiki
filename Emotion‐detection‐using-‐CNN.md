@@ -48,7 +48,7 @@ This project implements a Convolutional Neural Network (CNN) model for emotion r
 ## Folder Structure
 
 Upon running the script, the following folder structure is created:
-
+```
 data/
 │
 ├── train/
@@ -68,6 +68,7 @@ data/
     ├── sad/
     ├── surprised/
     └── neutral/
+```
 ## Model Architecture
 
 The CNN model architecture consists of several convolutional and pooling layers, followed by fully connected layers with dropout for regularization.
